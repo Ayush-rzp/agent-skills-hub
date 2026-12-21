@@ -13,24 +13,41 @@ import subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "data" / "repos.json").read_text(encoding="utf-8"))
+# SHA-256 repositories cannot be submodules of a SHA-1 repository
+for _r in [r for r in DATA if len(r["sha"]) != 40]:
+    print(f"skip {_r['repo']}: SHA-256 object format")
+DATA = [r for r in DATA if len(r["sha"]) == 40]
 
 CATEGORIES = {
     "01-official": ("Official", "Skills published by the companies behind the tools (Anthropic, OpenAI, Google, Microsoft, Vercel, Cloudflare, Hugging Face, Sentry...)."),
     "02-engineering": ("Engineering workflows", "Methodologies and skill packs that change how an agent plans, codes, reviews, tests and ships."),
     "03-underrated": ("Underrated and new", "Small, sharp, newer skills that do one thing well. Several have under 3k stars and are easy to miss."),
     "04-design": ("Design and frontend", "Taste, UI/UX, anti-slop interfaces and design systems."),
+    "16-animation-motion": ("Animation, motion and 3D", "GSAP, Three.js, WebGL shaders, Motion, Remotion, HyperFrames, Awwwards-style scroll effects, motion graphics and video."),
     "05-browser-testing": ("Browser and testing", "Let the agent drive a real browser, run Playwright and check its own work."),
     "06-docs-diagrams": ("Docs, diagrams and explainers", "Architecture diagrams, draw.io, Excalidraw, HTML explainers and slide decks."),
     "07-research-writing": ("Research and writing", "Science, social/web research, paper review and human-sounding prose."),
     "08-security": ("Security", "Audits, vulnerability research, skill scanning and reverse engineering. For authorized work only."),
     "09-business": ("Marketing, product and business", "Marketing, SEO, product management, founders and trading research."),
     "10-media-games": ("Media and games", "Game dev, Blender, sprites, motion graphics and image/content pipelines."),
+    "12-devops-cloud-data": ("DevOps, cloud and data", "Kubernetes, Terraform, AWS/GCP/Azure, CI/CD, observability, databases and data engineering."),
+    "13-languages-platforms": ("Languages and platforms", "Language, framework, mobile, desktop, embedded and game-engine skills."),
+    "14-ai-ml-agents": ("AI, ML and agent building", "ML training, RAG, evals, MCP, prompt and context engineering, agent memory and meta-skills."),
+    "15-productivity-knowledge": ("Productivity and knowledge", "Notes, second brain, documents, email, learning and everyday domains."),
     "11-mega-collections": ("Mega collections and directories", "Huge aggregations and curated link lists. Big to clone: fetch only what you need."),
 }
 
 NOTES = {
     "anthropics/financial-services": "Anthropic skills and plugins for finance: research, modeling, analysis.",
     "gsd-build/get-shit-done": "Command and workflow framework (no SKILL.md files).",
+    "NVIDIA/SkillSpector": "Security scanner for agent skills. Its SKILL.md files are test fixtures, so they are hidden from the installer.",
+    "snyk/agent-scan": "Scans skills and MCP servers for prompt injection and exfiltration. SKILL.md files are test fixtures (hidden).",
+    "cisco-ai-defense/skill-scanner": "Skill scanner for prompt injection and malicious patterns. SKILL.md files are test fixtures (hidden).",
+    "VoltAgent/awesome-design-md": "DESIGN.md files extracted from popular brand design systems: drop one in and the agent matches that look.",
+    "VoltAgent/awesome-claude-design": "68 DESIGN.md design-system inspirations for Claude Design and coding agents.",
+    "VoltAgent/official-design-md": "Official DESIGN.md files published by companies themselves.",
+    "emilkowalski/skills": "Emil Kowalski's animation and interface-craft skills (web animation, easing, transitions).",
+    "heygen-com/hyperframes": "HyperFrames: HTML-based video and motion graphics framework with agent skills.",
     "VoltAgent/claude-code-skills": "Curated link list (no SKILL.md files).",
     "travisvn/awesome-claude-skills": "Curated link list.",
     "hesreallyhim/awesome-claude-code": "Curated link list of skills, hooks, commands and tools.",
@@ -92,7 +109,10 @@ def register_gitlinks():
             staged[p] = sha
     wanted = {path_for(r): r["sha"] for r in DATA}
     for p in staged.keys() - wanted.keys():
-        sh("git", "rm", "--cached", "-q", p)
+        sh("git", "update-index", "--force-remove", p)
+        d = ROOT / p
+        if d.is_dir() and not any(d.iterdir()):
+            d.rmdir()
     for p, sha in wanted.items():
         (ROOT / p).mkdir(parents=True, exist_ok=True)
         if staged.get(p) != sha:
@@ -108,12 +128,15 @@ def write_readme():
         "Researched and curated from GitHub by stars, usefulness and freshness: official packs, the big",
         "frameworks, and a lot of small underrated skills that are easy to miss.",
         "",
+        "Every repo was checked through the GitHub API: real `SKILL.md` files, not archived, active in 2026.",
+        "Star-farmed look-alike repos, archived repos, detection-evasion tools and person-targeting OSINT were left out.",
+        "",
         "Each skill repo stays a real sub-repository: its own history, its own license, one command to update.",
         "Nothing is copied or relicensed here.",
         "",
         "Works with Claude Code, Codex, Cursor, Gemini CLI, Copilot and any agent that reads `SKILL.md`.",
         "",
-        "- [INDEX.md](INDEX.md): every individual skill with a direct link",
+        "- [INDEX.md](INDEX.md): every individual skill with a direct link, one page per category",
         "- [data/repos.json](data/repos.json): machine-readable catalog (stars, license, pinned commit, skill paths)",
         "",
         "## Quick start",
@@ -181,36 +204,71 @@ def write_readme():
     (ROOT / "README.md").write_text("\n".join(out), encoding="utf-8", newline="\n")
 
 
+PER_REPO_CAP = 300
+PAGE_BYTES = 400_000
+
+
 def write_index():
-    out = [
+    """INDEX.md is a table of contents; each category gets index/<category>.md
+    (one big file would be too large for GitHub to render)."""
+    idx = ROOT / "index"
+    idx.mkdir(exist_ok=True)
+    for old in idx.glob("*.md"):
+        old.unlink()
+    toc = [
         "# Skill Index",
         "",
-        "Every `SKILL.md` found in the sub-repositories, linked at the pinned commit.",
-        "Install any of them with `python scripts/skills.py install <repo-name>:<skill-name>`.",
+        "Every `SKILL.md` in the sub-repositories, one page per category.",
+        "Install any of them with `python scripts/skills.py install <repo-name>:<skill-name>`,",
+        "or search them all with `python scripts/skills.py search <words>`.",
         "",
-        "Mega collections (11-mega-collections) are listed by repo only: they hold thousands of skills,",
-        "many duplicated from the repos above. Browse them on GitHub or with `scripts/skills.py search`.",
-        "",
+        "| Category | Repos | Skills |",
+        "|---|---:|---:|",
     ]
-    for cat, (title, _) in CATEGORIES.items():
-        rows = [r for r in DATA if r["category"] == cat]
+    for cat, (title, blurb) in CATEGORIES.items():
+        rows = sorted([r for r in DATA if r["category"] == cat], key=lambda r: -r["stars"])
         if not rows:
             continue
-        out += [f"## {cat}: {title}", ""]
+        n = sum(len(r["skills"]) for r in rows)
+        toc.append(f"| [{cat}: {title}](index/{cat}.md) | {len(rows)} | {n:,} |")
+        blocks = []
         for r in rows:
-            out.append(f"### [{r['repo']}]({r['url']}) ({count(r)} skills, {r['license']})")
-            out.append("")
+            b = [f"## [{r['repo']}]({r['url']})", "", f"{stars(r['stars'])} stars, {count(r)} skills, {r['license']}", ""]
+            note = NOTES.get(r["repo"]) or r["description"]
+            if note:
+                b += [f"_{clean(note, 200)}_", ""]
             if cat == "11-mega-collections":
-                out.append(f"_{clean(NOTES.get(r['repo']) or r['description'], 200)}_")
+                b.append(f"Browse on GitHub: {r['url']}")
             elif not r["skills"]:
-                out.append("_No SKILL.md files: see the repo README._")
+                b.append("_No installable SKILL.md files: see the repo README._")
             else:
-                for s in r["skills"]:
-                    link = f"https://github.com/{r['repo']}/blob/{r['sha']}/{s['path']}"
+                base = f"https://github.com/{r['repo']}/blob/{r['branch']}/"
+                for s in r["skills"][:PER_REPO_CAP]:
                     folder = s["path"].rsplit("/", 1)[0] if "/" in s["path"] else "."
-                    out.append(f"- [{s['name']}]({link}) `{folder}`")
-            out.append("")
-    (ROOT / "INDEX.md").write_text("\n".join(out), encoding="utf-8", newline="\n")
+                    b.append(f"- [{s['name']}]({base}{s['path']}) `{folder}`")
+                extra = len(r["skills"]) - PER_REPO_CAP
+                if extra > 0:
+                    b.append(f"- ...and {extra} more: browse {r['url']} or use `scripts/skills.py search`")
+            b.append("")
+            blocks.append("\n".join(b))
+        # pack repo blocks into pages small enough for GitHub to render
+        pages, cur = [], []
+        for b in blocks:
+            if cur and sum(len(x.encode()) for x in cur) + len(b.encode()) > PAGE_BYTES:
+                pages.append(cur)
+                cur = []
+            cur.append(b)
+        pages.append(cur)
+        names = [f"{cat}.md" if i == 0 else f"{cat}-{i + 1}.md" for i in range(len(pages))]
+        links = " ".join(f"[{i + 1}]({n})" for i, n in enumerate(names)) if len(pages) > 1 else ""
+        for i, (name, page) in enumerate(zip(names, pages)):
+            head = [f"# {cat}: {title}" + (f" (part {i + 1} of {len(pages)})" if len(pages) > 1 else ""), "", blurb, "",
+                    "[Back to index](../INDEX.md)" + (f" · Parts: {links}" if links else ""), ""]
+            (idx / name).write_text("\n".join(head) + "\n" + "\n".join(page), encoding="utf-8", newline="\n")
+        parts = "" if len(pages) == 1 else " (" + ", ".join(f"[part {i + 1}](index/{n})" for i, n in enumerate(names)) + ")"
+        toc[-1] = toc[-1].replace(f"(index/{cat}.md) |", f"(index/{cat}.md){parts} |")
+    toc.append("")
+    (ROOT / "INDEX.md").write_text("\n".join(toc), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
