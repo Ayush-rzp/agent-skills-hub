@@ -1,0 +1,640 @@
+[submodule "01-official/anthropics__skills"]
+	path = 01-official/anthropics__skills
+	url = https://github.com/anthropics/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/anthropics__claude-plugins-official"]
+	path = 01-official/anthropics__claude-plugins-official
+	url = https://github.com/anthropics/claude-plugins-official.git
+	branch = main
+	shallow = true
+[submodule "01-official/anthropics__knowledge-work-plugins"]
+	path = 01-official/anthropics__knowledge-work-plugins
+	url = https://github.com/anthropics/knowledge-work-plugins.git
+	branch = main
+	shallow = true
+[submodule "01-official/anthropics__financial-services"]
+	path = 01-official/anthropics__financial-services
+	url = https://github.com/anthropics/financial-services.git
+	branch = main
+	shallow = true
+[submodule "01-official/anthropics__launch-your-agent"]
+	path = 01-official/anthropics__launch-your-agent
+	url = https://github.com/anthropics/launch-your-agent.git
+	branch = main
+	shallow = true
+[submodule "01-official/openai__skills"]
+	path = 01-official/openai__skills
+	url = https://github.com/openai/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/vercel-labs__agent-skills"]
+	path = 01-official/vercel-labs__agent-skills
+	url = https://github.com/vercel-labs/agent-skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/google__skills"]
+	path = 01-official/google__skills
+	url = https://github.com/google/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/google-labs-code__stitch-skills"]
+	path = 01-official/google-labs-code__stitch-skills
+	url = https://github.com/google-labs-code/stitch-skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/microsoft__skills"]
+	path = 01-official/microsoft__skills
+	url = https://github.com/microsoft/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/github__awesome-copilot"]
+	path = 01-official/github__awesome-copilot
+	url = https://github.com/github/awesome-copilot.git
+	branch = main
+	shallow = true
+[submodule "01-official/huggingface__skills"]
+	path = 01-official/huggingface__skills
+	url = https://github.com/huggingface/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/cloudflare__skills"]
+	path = 01-official/cloudflare__skills
+	url = https://github.com/cloudflare/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/supabase__agent-skills"]
+	path = 01-official/supabase__agent-skills
+	url = https://github.com/supabase/agent-skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/expo__skills"]
+	path = 01-official/expo__skills
+	url = https://github.com/expo/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/callstackincubator__agent-skills"]
+	path = 01-official/callstackincubator__agent-skills
+	url = https://github.com/callstackincubator/agent-skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/getsentry__skills"]
+	path = 01-official/getsentry__skills
+	url = https://github.com/getsentry/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/hashicorp__agent-skills"]
+	path = 01-official/hashicorp__agent-skills
+	url = https://github.com/hashicorp/agent-skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/remotion-dev__skills"]
+	path = 01-official/remotion-dev__skills
+	url = https://github.com/remotion-dev/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/dotnet__skills"]
+	path = 01-official/dotnet__skills
+	url = https://github.com/dotnet/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/langchain-ai__langchain-skills"]
+	path = 01-official/langchain-ai__langchain-skills
+	url = https://github.com/langchain-ai/langchain-skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/posit-dev__skills"]
+	path = 01-official/posit-dev__skills
+	url = https://github.com/posit-dev/skills.git
+	branch = main
+	shallow = true
+[submodule "01-official/janestreet__agent_skills"]
+	path = 01-official/janestreet__agent_skills
+	url = https://github.com/janestreet/agent_skills.git
+	branch = master
+	shallow = true
+[submodule "01-official/obsidianmd__obsidian-skills"]
+	path = 01-official/obsidianmd__obsidian-skills
+	url = https://github.com/obsidianmd/obsidian-skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/obra__superpowers"]
+	path = 02-engineering/obra__superpowers
+	url = https://github.com/obra/superpowers.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/mattpocock__skills"]
+	path = 02-engineering/mattpocock__skills
+	url = https://github.com/mattpocock/skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/addyosmani__agent-skills"]
+	path = 02-engineering/addyosmani__agent-skills
+	url = https://github.com/addyosmani/agent-skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/garrytan__gstack"]
+	path = 02-engineering/garrytan__gstack
+	url = https://github.com/garrytan/gstack.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/EveryInc__compound-engineering-plugin"]
+	path = 02-engineering/EveryInc__compound-engineering-plugin
+	url = https://github.com/EveryInc/compound-engineering-plugin.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/wshobson__agents"]
+	path = 02-engineering/wshobson__agents
+	url = https://github.com/wshobson/agents.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/gsd-build__get-shit-done"]
+	path = 02-engineering/gsd-build__get-shit-done
+	url = https://github.com/gsd-build/get-shit-done.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/OthmanAdi__planning-with-files"]
+	path = 02-engineering/OthmanAdi__planning-with-files
+	url = https://github.com/OthmanAdi/planning-with-files.git
+	branch = master
+	shallow = true
+[submodule "02-engineering/muratcankoylan__Agent-Skills-for-Context-Engineering"]
+	path = 02-engineering/muratcankoylan__Agent-Skills-for-Context-Engineering
+	url = https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/NeoLabHQ__context-engineering-kit"]
+	path = 02-engineering/NeoLabHQ__context-engineering-kit
+	url = https://github.com/NeoLabHQ/context-engineering-kit.git
+	branch = master
+	shallow = true
+[submodule "02-engineering/Jeffallan__claude-skills"]
+	path = 02-engineering/Jeffallan__claude-skills
+	url = https://github.com/Jeffallan/claude-skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/alirezarezvani__claude-skills"]
+	path = 02-engineering/alirezarezvani__claude-skills
+	url = https://github.com/alirezarezvani/claude-skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/michaelshimeles__rstack"]
+	path = 02-engineering/michaelshimeles__rstack
+	url = https://github.com/michaelshimeles/rstack.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/Trystan-SA__product-engineer-skills"]
+	path = 02-engineering/Trystan-SA__product-engineer-skills
+	url = https://github.com/Trystan-SA/product-engineer-skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/mhattingpete__claude-skills-marketplace"]
+	path = 02-engineering/mhattingpete__claude-skills-marketplace
+	url = https://github.com/mhattingpete/claude-skills-marketplace.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/daymade__claude-code-skills"]
+	path = 02-engineering/daymade__claude-code-skills
+	url = https://github.com/daymade/claude-code-skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/jezweb__claude-skills"]
+	path = 02-engineering/jezweb__claude-skills
+	url = https://github.com/jezweb/claude-skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/Dimillian__Skills"]
+	path = 02-engineering/Dimillian__Skills
+	url = https://github.com/Dimillian/Skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/skills-directory__skill-codex"]
+	path = 02-engineering/skills-directory__skill-codex
+	url = https://github.com/skills-directory/skill-codex.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/openai__codex-plugin-cc"]
+	path = 02-engineering/openai__codex-plugin-cc
+	url = https://github.com/openai/codex-plugin-cc.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/ciembor__agent-rules-books"]
+	path = 02-engineering/ciembor__agent-rules-books
+	url = https://github.com/ciembor/agent-rules-books.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/multica-ai__andrej-karpathy-skills"]
+	path = 02-engineering/multica-ai__andrej-karpathy-skills
+	url = https://github.com/multica-ai/andrej-karpathy-skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/czlonkowski__n8n-skills"]
+	path = 02-engineering/czlonkowski__n8n-skills
+	url = https://github.com/czlonkowski/n8n-skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/twostraws__SwiftUI-Agent-Skill"]
+	path = 02-engineering/twostraws__SwiftUI-Agent-Skill
+	url = https://github.com/twostraws/SwiftUI-Agent-Skill.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/CharlesWiltgen__Axiom"]
+	path = 02-engineering/CharlesWiltgen__Axiom
+	url = https://github.com/CharlesWiltgen/Axiom.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/conorluddy__ios-simulator-skill"]
+	path = 02-engineering/conorluddy__ios-simulator-skill
+	url = https://github.com/conorluddy/ios-simulator-skill.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/rshankras__claude-code-apple-skills"]
+	path = 02-engineering/rshankras__claude-code-apple-skills
+	url = https://github.com/rshankras/claude-code-apple-skills.git
+	branch = main
+	shallow = true
+[submodule "02-engineering/Aaronontheweb__dotnet-skills"]
+	path = 02-engineering/Aaronontheweb__dotnet-skills
+	url = https://github.com/Aaronontheweb/dotnet-skills.git
+	branch = master
+	shallow = true
+[submodule "02-engineering/dgreenheck__webgpu-claude-skill"]
+	path = 02-engineering/dgreenheck__webgpu-claude-skill
+	url = https://github.com/dgreenheck/webgpu-claude-skill.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/mankidev__antialgorithm"]
+	path = 03-underrated/mankidev__antialgorithm
+	url = https://github.com/mankidev/antialgorithm.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/karthikrshet__seed-skill"]
+	path = 03-underrated/karthikrshet__seed-skill
+	url = https://github.com/karthikrshet/seed-skill.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/Q00__ouroboros"]
+	path = 03-underrated/Q00__ouroboros
+	url = https://github.com/Q00/ouroboros.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/JuliusBrussee__caveman"]
+	path = 03-underrated/JuliusBrussee__caveman
+	url = https://github.com/JuliusBrussee/caveman.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/RobMitt__grill-me-skill"]
+	path = 03-underrated/RobMitt__grill-me-skill
+	url = https://github.com/RobMitt/grill-me-skill.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/Kulaxyz__self-learning-skills"]
+	path = 03-underrated/Kulaxyz__self-learning-skills
+	url = https://github.com/Kulaxyz/self-learning-skills.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/mohi-devhub__antivibe"]
+	path = 03-underrated/mohi-devhub__antivibe
+	url = https://github.com/mohi-devhub/antivibe.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/AhmadHassan-BTed__MyAgentIsSchizophrenic"]
+	path = 03-underrated/AhmadHassan-BTed__MyAgentIsSchizophrenic
+	url = https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/DrCatHicks__learning-opportunities"]
+	path = 03-underrated/DrCatHicks__learning-opportunities
+	url = https://github.com/DrCatHicks/learning-opportunities.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/EricJujianZou__rederive"]
+	path = 03-underrated/EricJujianZou__rederive
+	url = https://github.com/EricJujianZou/rederive.git
+	branch = master
+	shallow = true
+[submodule "03-underrated/aiwithremy__claude-skills-llm-council"]
+	path = 03-underrated/aiwithremy__claude-skills-llm-council
+	url = https://github.com/aiwithremy/claude-skills-llm-council.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/Jakeschincariol__arena-skill"]
+	path = 03-underrated/Jakeschincariol__arena-skill
+	url = https://github.com/Jakeschincariol/arena-skill.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/virgiliojr94__book-to-skill"]
+	path = 03-underrated/virgiliojr94__book-to-skill
+	url = https://github.com/virgiliojr94/book-to-skill.git
+	branch = master
+	shallow = true
+[submodule "03-underrated/RinDig__icm-architect"]
+	path = 03-underrated/RinDig__icm-architect
+	url = https://github.com/RinDig/icm-architect.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/Kiterlin__anti-defensive-writing"]
+	path = 03-underrated/Kiterlin__anti-defensive-writing
+	url = https://github.com/Kiterlin/anti-defensive-writing.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/danyuchn__asd-ste100-skill"]
+	path = 03-underrated/danyuchn__asd-ste100-skill
+	url = https://github.com/danyuchn/asd-ste100-skill.git
+	branch = master
+	shallow = true
+[submodule "03-underrated/nidhinjs__prompt-master"]
+	path = 03-underrated/nidhinjs__prompt-master
+	url = https://github.com/nidhinjs/prompt-master.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/DreambigOu__ELI5"]
+	path = 03-underrated/DreambigOu__ELI5
+	url = https://github.com/DreambigOu/ELI5.git
+	branch = main
+	shallow = true
+[submodule "03-underrated/QingYunA__answer-me-with-html"]
+	path = 03-underrated/QingYunA__answer-me-with-html
+	url = https://github.com/QingYunA/answer-me-with-html.git
+	branch = main
+	shallow = true
+[submodule "04-design/nextlevelbuilder__ui-ux-pro-max-skill"]
+	path = 04-design/nextlevelbuilder__ui-ux-pro-max-skill
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+	branch = main
+	shallow = true
+[submodule "04-design/Leonxlnx__taste-skill"]
+	path = 04-design/Leonxlnx__taste-skill
+	url = https://github.com/Leonxlnx/taste-skill.git
+	branch = main
+	shallow = true
+[submodule "04-design/pbakaus__impeccable"]
+	path = 04-design/pbakaus__impeccable
+	url = https://github.com/pbakaus/impeccable.git
+	branch = main
+	shallow = true
+[submodule "04-design/heydamir__unslop"]
+	path = 04-design/heydamir__unslop
+	url = https://github.com/heydamir/unslop.git
+	branch = main
+	shallow = true
+[submodule "04-design/jakubkrehel__skills"]
+	path = 04-design/jakubkrehel__skills
+	url = https://github.com/jakubkrehel/skills.git
+	branch = main
+	shallow = true
+[submodule "04-design/MengTo__Skills"]
+	path = 04-design/MengTo__Skills
+	url = https://github.com/MengTo/Skills.git
+	branch = main
+	shallow = true
+[submodule "04-design/dominikmartn__nothing-design-skill"]
+	path = 04-design/dominikmartn__nothing-design-skill
+	url = https://github.com/dominikmartn/nothing-design-skill.git
+	branch = main
+	shallow = true
+[submodule "04-design/bergside__awesome-design-skills"]
+	path = 04-design/bergside__awesome-design-skills
+	url = https://github.com/bergside/awesome-design-skills.git
+	branch = main
+	shallow = true
+[submodule "04-design/abdiraimov-otabek__dashboard-design-skill"]
+	path = 04-design/abdiraimov-otabek__dashboard-design-skill
+	url = https://github.com/abdiraimov-otabek/dashboard-design-skill.git
+	branch = main
+	shallow = true
+[submodule "04-design/nateherkai__scroll-craft"]
+	path = 04-design/nateherkai__scroll-craft
+	url = https://github.com/nateherkai/scroll-craft.git
+	branch = main
+	shallow = true
+[submodule "04-design/freshtechbro__claudedesignskills"]
+	path = 04-design/freshtechbro__claudedesignskills
+	url = https://github.com/freshtechbro/claudedesignskills.git
+	branch = main
+	shallow = true
+[submodule "05-browser-testing/vercel-labs__agent-browser"]
+	path = 05-browser-testing/vercel-labs__agent-browser
+	url = https://github.com/vercel-labs/agent-browser.git
+	branch = main
+	shallow = true
+[submodule "05-browser-testing/SawyerHood__dev-browser"]
+	path = 05-browser-testing/SawyerHood__dev-browser
+	url = https://github.com/SawyerHood/dev-browser.git
+	branch = main
+	shallow = true
+[submodule "05-browser-testing/lackeyjb__playwright-skill"]
+	path = 05-browser-testing/lackeyjb__playwright-skill
+	url = https://github.com/lackeyjb/playwright-skill.git
+	branch = main
+	shallow = true
+[submodule "05-browser-testing/microsoft__playwright-cli"]
+	path = 05-browser-testing/microsoft__playwright-cli
+	url = https://github.com/microsoft/playwright-cli.git
+	branch = main
+	shallow = true
+[submodule "06-docs-diagrams/tt-a1i__archify"]
+	path = 06-docs-diagrams/tt-a1i__archify
+	url = https://github.com/tt-a1i/archify.git
+	branch = main
+	shallow = true
+[submodule "06-docs-diagrams/nicobailon__visual-explainer"]
+	path = 06-docs-diagrams/nicobailon__visual-explainer
+	url = https://github.com/nicobailon/visual-explainer.git
+	branch = main
+	shallow = true
+[submodule "06-docs-diagrams/Agents365-ai__drawio-skill"]
+	path = 06-docs-diagrams/Agents365-ai__drawio-skill
+	url = https://github.com/Agents365-ai/drawio-skill.git
+	branch = main
+	shallow = true
+[submodule "06-docs-diagrams/yctimlin__mcp_excalidraw"]
+	path = 06-docs-diagrams/yctimlin__mcp_excalidraw
+	url = https://github.com/yctimlin/mcp_excalidraw.git
+	branch = main
+	shallow = true
+[submodule "06-docs-diagrams/zarazhangrui__codebase-to-course"]
+	path = 06-docs-diagrams/zarazhangrui__codebase-to-course
+	url = https://github.com/zarazhangrui/codebase-to-course.git
+	branch = main
+	shallow = true
+[submodule "06-docs-diagrams/axtonliu__axton-obsidian-visual-skills"]
+	path = 06-docs-diagrams/axtonliu__axton-obsidian-visual-skills
+	url = https://github.com/axtonliu/axton-obsidian-visual-skills.git
+	branch = main
+	shallow = true
+[submodule "06-docs-diagrams/wheresryan22__anatomy"]
+	path = 06-docs-diagrams/wheresryan22__anatomy
+	url = https://github.com/wheresryan22/anatomy.git
+	branch = main
+	shallow = true
+[submodule "06-docs-diagrams/op7418__guizang-ppt-skill"]
+	path = 06-docs-diagrams/op7418__guizang-ppt-skill
+	url = https://github.com/op7418/guizang-ppt-skill.git
+	branch = main
+	shallow = true
+[submodule "07-research-writing/blader__humanizer"]
+	path = 07-research-writing/blader__humanizer
+	url = https://github.com/blader/humanizer.git
+	branch = main
+	shallow = true
+[submodule "07-research-writing/K-Dense-AI__scientific-agent-skills"]
+	path = 07-research-writing/K-Dense-AI__scientific-agent-skills
+	url = https://github.com/K-Dense-AI/scientific-agent-skills.git
+	branch = main
+	shallow = true
+[submodule "07-research-writing/mvanhorn__last30days-skill"]
+	path = 07-research-writing/mvanhorn__last30days-skill
+	url = https://github.com/mvanhorn/last30days-skill.git
+	branch = main
+	shallow = true
+[submodule "07-research-writing/teng-lin__notebooklm-py"]
+	path = 07-research-writing/teng-lin__notebooklm-py
+	url = https://github.com/teng-lin/notebooklm-py.git
+	branch = main
+	shallow = true
+[submodule "07-research-writing/ScrapeCreators__social-media-research-skills"]
+	path = 07-research-writing/ScrapeCreators__social-media-research-skills
+	url = https://github.com/ScrapeCreators/social-media-research-skills.git
+	branch = main
+	shallow = true
+[submodule "07-research-writing/Oldcircle__geo-sleuth"]
+	path = 07-research-writing/Oldcircle__geo-sleuth
+	url = https://github.com/Oldcircle/geo-sleuth.git
+	branch = main
+	shallow = true
+[submodule "07-research-writing/Spark-To-Paper-Skills__paperjury"]
+	path = 07-research-writing/Spark-To-Paper-Skills__paperjury
+	url = https://github.com/Spark-To-Paper-Skills/paperjury.git
+	branch = main
+	shallow = true
+[submodule "08-security/trailofbits__skills"]
+	path = 08-security/trailofbits__skills
+	url = https://github.com/trailofbits/skills.git
+	branch = main
+	shallow = true
+[submodule "08-security/cloudflare__security-audit-skill"]
+	path = 08-security/cloudflare__security-audit-skill
+	url = https://github.com/cloudflare/security-audit-skill.git
+	branch = main
+	shallow = true
+[submodule "08-security/NVIDIA__SkillSpector"]
+	path = 08-security/NVIDIA__SkillSpector
+	url = https://github.com/NVIDIA/SkillSpector.git
+	branch = main
+	shallow = true
+[submodule "08-security/elementalsouls__Claude-BugHunter"]
+	path = 08-security/elementalsouls__Claude-BugHunter
+	url = https://github.com/elementalsouls/Claude-BugHunter.git
+	branch = main
+	shallow = true
+[submodule "08-security/SimoneAvogadro__android-reverse-engineering-skill"]
+	path = 08-security/SimoneAvogadro__android-reverse-engineering-skill
+	url = https://github.com/SimoneAvogadro/android-reverse-engineering-skill.git
+	branch = master
+	shallow = true
+[submodule "08-security/gadievron__raptor"]
+	path = 08-security/gadievron__raptor
+	url = https://github.com/gadievron/raptor.git
+	branch = main
+	shallow = true
+[submodule "09-business/coreyhaines31__marketingskills"]
+	path = 09-business/coreyhaines31__marketingskills
+	url = https://github.com/coreyhaines31/marketingskills.git
+	branch = main
+	shallow = true
+[submodule "09-business/phuryn__pm-skills"]
+	path = 09-business/phuryn__pm-skills
+	url = https://github.com/phuryn/pm-skills.git
+	branch = main
+	shallow = true
+[submodule "09-business/Ryze-AI-Adgent__open-seo-mcp-claude-skills"]
+	path = 09-business/Ryze-AI-Adgent__open-seo-mcp-claude-skills
+	url = https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills.git
+	branch = main
+	shallow = true
+[submodule "09-business/tradermonty__claude-trading-skills"]
+	path = 09-business/tradermonty__claude-trading-skills
+	url = https://github.com/tradermonty/claude-trading-skills.git
+	branch = main
+	shallow = true
+[submodule "09-business/emotixco__claude-skills-founder"]
+	path = 09-business/emotixco__claude-skills-founder
+	url = https://github.com/emotixco/claude-skills-founder.git
+	branch = main
+	shallow = true
+[submodule "09-business/onvoyage-ai__gtm-engineer-skills"]
+	path = 09-business/onvoyage-ai__gtm-engineer-skills
+	url = https://github.com/onvoyage-ai/gtm-engineer-skills.git
+	branch = main
+	shallow = true
+[submodule "10-media-games/gamedev-skills__awesome-gamedev-agent-skills"]
+	path = 10-media-games/gamedev-skills__awesome-gamedev-agent-skills
+	url = https://github.com/gamedev-skills/awesome-gamedev-agent-skills.git
+	branch = main
+	shallow = true
+[submodule "10-media-games/EL4CTEO__blender-skills"]
+	path = 10-media-games/EL4CTEO__blender-skills
+	url = https://github.com/EL4CTEO/blender-skills.git
+	branch = main
+	shallow = true
+[submodule "10-media-games/0x0funky__agent-sprite-forge"]
+	path = 10-media-games/0x0funky__agent-sprite-forge
+	url = https://github.com/0x0funky/agent-sprite-forge.git
+	branch = main
+	shallow = true
+[submodule "10-media-games/charlie947__motion-graphics-skills"]
+	path = 10-media-games/charlie947__motion-graphics-skills
+	url = https://github.com/charlie947/motion-graphics-skills.git
+	branch = main
+	shallow = true
+[submodule "10-media-games/JimLiu__baoyu-skills"]
+	path = 10-media-games/JimLiu__baoyu-skills
+	url = https://github.com/JimLiu/baoyu-skills.git
+	branch = main
+	shallow = true
+[submodule "11-mega-collections/sickn33__agentic-awesome-skills"]
+	path = 11-mega-collections/sickn33__agentic-awesome-skills
+	url = https://github.com/sickn33/agentic-awesome-skills.git
+	branch = main
+	shallow = true
+[submodule "11-mega-collections/VoltAgent__claude-code-skills"]
+	path = 11-mega-collections/VoltAgent__claude-code-skills
+	url = https://github.com/VoltAgent/claude-code-skills.git
+	branch = main
+	shallow = true
+[submodule "11-mega-collections/ComposioHQ__awesome-claude-skills"]
+	path = 11-mega-collections/ComposioHQ__awesome-claude-skills
+	url = https://github.com/ComposioHQ/awesome-claude-skills.git
+	branch = master
+	shallow = true
+[submodule "11-mega-collections/composio-community__awesome-codex-skills"]
+	path = 11-mega-collections/composio-community__awesome-codex-skills
+	url = https://github.com/composio-community/awesome-codex-skills.git
+	branch = master
+	shallow = true
+[submodule "11-mega-collections/travisvn__awesome-claude-skills"]
+	path = 11-mega-collections/travisvn__awesome-claude-skills
+	url = https://github.com/travisvn/awesome-claude-skills.git
+	branch = main
+	shallow = true
+[submodule "11-mega-collections/hesreallyhim__awesome-claude-code"]
+	path = 11-mega-collections/hesreallyhim__awesome-claude-code
+	url = https://github.com/hesreallyhim/awesome-claude-code.git
+	branch = main
+	shallow = true
+[submodule "11-mega-collections/davila7__claude-code-templates"]
+	path = 11-mega-collections/davila7__claude-code-templates
+	url = https://github.com/davila7/claude-code-templates.git
+	branch = main
+	shallow = true
+[submodule "11-mega-collections/agentskills__agentskills"]
+	path = 11-mega-collections/agentskills__agentskills
+	url = https://github.com/agentskills/agentskills.git
+	branch = main
+	shallow = true
+[submodule "11-mega-collections/vercel-labs__skills"]
+	path = 11-mega-collections/vercel-labs__skills
+	url = https://github.com/vercel-labs/skills.git
+	branch = main
+	shallow = true
